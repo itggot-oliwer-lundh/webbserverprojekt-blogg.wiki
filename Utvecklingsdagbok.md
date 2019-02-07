@@ -1,0 +1,1 @@
+Idag skapade jag själva projektet och började jobba på inloggningssystemet med att göra så man kan skapa användare. Nästa gång ska jag fortsätta med det och göra så att man kan logga in med det skapade kontot.
