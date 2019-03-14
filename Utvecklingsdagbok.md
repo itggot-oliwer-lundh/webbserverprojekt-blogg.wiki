@@ -6,3 +6,6 @@ Idag gjorde jag en login sida där man kunde logga in med användaren som man ny
 
 07/03-19
 Idag gjorde jag så att man från en profil kan lägga in ett inlägg i databasen. Nästa gång ska jag göra ett flöde där man ser allas inlägg och inlägg som en specifik profil har gjort. Det som var svårt var att få till databasen eftersom jag glömmer spara hela tiden när jag modifierar eller lägger till tabeller. Jag hade även problem med sessions i inlägget men det löste sig. 
+
+14/03-19
+Idag gjorde jag så att man kunde printa ut en användares inlägg på dens profilsida. Hade problem med att måsvingar var på fel ställe och det gjorde så att inget funkade alls. Nästa gång blir det ett nytt projekt. 
